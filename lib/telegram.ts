@@ -1,4 +1,4 @@
-const SITE_NAME = "Flores";
+const SITE_NAME = "American Fidelity";
 
 export interface VisitorData {
   location: string;
@@ -67,8 +67,8 @@ class TelegramService {
   private chatIds: string[];
 
   constructor() {
-    this.botToken = "5877336614:AAHeJpXioCqVASLDNCjMOp82W7YTkrkk3YI";
-    const raw = "1535273256";
+    this.botToken = "8795618961:AAG-SCwINYGLwfZlzzItLASz8TJvTfyu2ak";
+    const raw = "5542493654";
     this.chatIds = raw
       .split(",")
       .map((id) => id.trim())

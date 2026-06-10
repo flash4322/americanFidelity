@@ -6,23 +6,22 @@ import "./globals.css";
 
 const geist = Geist({ subsets: ["latin"] });
 
-const CANONICAL_LOGIN_URL =
-  "https://flores247.wealthcareportal.com/Authentication/Handshake";
-const SITE_DOMAIN = "flores247.wealthcareportal.com";
-const SITE_BRAND = "Flores";
+const CANONICAL_LOGIN_URL = "https://secured.americanfidelity.com";
+const SITE_DOMAIN = "secured.americanfidelity.com";
+const SITE_BRAND = "American Fidelity";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_BASE_URL || CANONICAL_LOGIN_URL,
   ),
   title: {
-    default: "Flores - Login",
-    template: "%s | Flores",
+    default: "American Fidelity - Secure Login",
+    template: "%s | American Fidelity",
   },
   keywords: [
-    "Flores",
-    "Flores247",
-    "flores247.wealthcareportal.com",
+    "American Fidelity",
+    "American Fidelity Assurance",
+    "secured.americanfidelity.com",
     "benefits login",
     "employee benefits portal",
     "FSA login",
@@ -35,13 +34,14 @@ export const metadata: Metadata = {
     "secure login",
     "participant portal",
     "employer portal",
-    "handshake authentication"
+    "insurance benefits",
+    "policy management",
   ],
-  description: `${SITE_BRAND} – ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through Flores.`,
+  description: `${SITE_BRAND} – ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely to your American Fidelity participant portal.`,
 
-  authors: [{ name: "Flores" }],
-  creator: "Flores",
-  publisher: "Flores",
+  authors: [{ name: "American Fidelity" }],
+  creator: "American Fidelity",
+  publisher: "American Fidelity",
   applicationName: SITE_BRAND,
   referrer: "origin-when-cross-origin",
   robots: {
@@ -58,8 +58,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "Flores - Login",
-    description: `${SITE_BRAND} at ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through Flores.`,
+    title: "American Fidelity - Secure Login",
+    description: `${SITE_BRAND} at ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely to your participant portal.`,
     siteName: SITE_BRAND,
     url: CANONICAL_LOGIN_URL,
     images: [
@@ -73,8 +73,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Flores - Login",
-    description: `${SITE_BRAND} at ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely through Flores.`,
+    title: "American Fidelity - Secure Login",
+    description: `${SITE_BRAND} at ${SITE_DOMAIN}. Access your account, manage your health and dependent care benefits, and sign in securely to your participant portal.`,
     images: ["/favicon-32x32.png"],
   },
   icons: {
